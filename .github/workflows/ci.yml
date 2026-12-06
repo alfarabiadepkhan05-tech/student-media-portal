@@ -19,6 +19,6 @@ jobs:
       - name: Compile Python files
         run: python -m compileall -q app.py tests
       - name: Run automated tests
-        run: pytest -v
+        run: python -m pytest -v
       - name: Build Docker image
         run: docker build -t student-media-portal:ci .
